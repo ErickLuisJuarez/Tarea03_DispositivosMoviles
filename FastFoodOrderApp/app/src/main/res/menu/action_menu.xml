@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_buscar"
+        android:icon="@drawable/outline_search_24"
+        android:title="@string/cancelar_pedido"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/action_configuración"
+        android:icon="@drawable/outline_settings_24"
+        android:title="@string/reenviar_pedido"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/action_cancelar"
+        android:title="@string/cancelar_pedido"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_reenviar"
+        android:title="@string/reenviar_pedido"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_modificar"
+        android:title="@string/modificar_pedido"
+        app:showAsAction="never"/>
+
+</menu>
