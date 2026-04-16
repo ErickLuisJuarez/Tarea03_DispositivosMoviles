@@ -1,4 +1,4 @@
 # Tarea03_DispositivosMoviles
 
-Integrantes: Erick Luis Juarez /n
+Integrantes: Erick Luis Juarez
              Camila Sanchez Flores
